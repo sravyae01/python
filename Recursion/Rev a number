@@ -1,0 +1,11 @@
+def reverseNum(n,rev):
+    if n<=0:
+        return rev
+    rem=n%10
+    rev=(rev*10)+rem
+    n=n//10
+    return reverseNum(n,rev)
+
+n=int(input("Enter a number"))
+res=reverseNum(n,0)
+print(f"The reversal of (n) is:{res}")
